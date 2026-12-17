@@ -4,8 +4,6 @@
 # fable.prophet <a href="https://pkg.mitchelloharawild.com/fable.prophet/"><img src="man/figures/logo.svg" align="right" height="139" alt="fable.prophet website" /></a>
 
 [![R-CMD-check](https://github.com/mitchelloharawild/fable.prophet/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/fable.prophet/actions/workflows/R-CMD-check.yaml)
-[![Codecov test
-coverage](https://codecov.io/gh/mitchelloharawild/fable.prophet/branch/main/graph/badge.svg)](https://app.codecov.io/gh/mitchelloharawild/fable.prophet?branch=main)
 [![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/fable.prophet)](https://cran.r-project.org/package=fable.prophet)
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)

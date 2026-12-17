@@ -22,7 +22,6 @@ Suggests:
     future,
     testthat,
     ggplot2,
-    covr,
     knitr,
     rmarkdown
 ByteCompile: true

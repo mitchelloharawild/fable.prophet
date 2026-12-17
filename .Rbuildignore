@@ -3,7 +3,6 @@
 ^README\.Rmd$
 ^fable\.prophet\.Rproj$
 ^\.Rproj\.user$
-^codecov\.yml$
 ^appveyor\.yml$
 ^tic\.R$
 ^_pkgdown\.yml$
