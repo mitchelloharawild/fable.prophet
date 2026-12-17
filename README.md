@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# fable.prophet
+# fable.prophet <a href="https://pkg.mitchelloharawild.com/fable.prophet/"><img src="man/figures/logo.svg" align="right" height="139" alt="fable.prophet website" /></a>
 
 [![R-CMD-check](https://github.com/mitchelloharawild/fable.prophet/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/fable.prophet/actions/workflows/R-CMD-check.yaml)
 [![Codecov test
