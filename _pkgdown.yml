@@ -1,4 +1,11 @@
 template:
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The fable.prophet hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
   params:
     bootswatch: cosmo
   includes:
